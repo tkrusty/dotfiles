@@ -19,6 +19,8 @@ lsp.on_attach(function(client, bufnr)
     vim.keymap.set("n", "<leader>la", function() vim.lsp.buf.code_action() end, opts)
 
     vim.keymap.set("n", "<C-h>", function() vim.lsp.buf.hover() end, opts)
+    vim.keymap.set("n", "<C-L>", function() vim.lsp.buf.references() end, opts)
+    vim.keymap.set({"n", "i"}, "<C-S>", function() vim.lsp.buf.signature_help() end, opts)
 end)
 
 -- automatic installs
@@ -91,4 +93,4 @@ lspconfig.omnisharp.setup({})
 lspconfig.texlab.setup({})
 lspconfig.denols.setup({})
 lspconfig.asm_lsp.setup({})
--- lspconfig.clangd.setup({})   -- why no working :(
+lspconfig.clangd.setup({})   -- seems to work for now?
