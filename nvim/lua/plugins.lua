@@ -58,7 +58,15 @@ return {
     { "nvim-lualine/lualine.nvim", dependencies = { "nvim-tree/nvim-web-devicons", opt = true } },
     "akinsho/bufferline.nvim",
     "petertriho/nvim-scrollbar",
-    { "kevinhwang91/nvim-ufo", dependencies = { "kevinhwang91/promise-async", "luukvbaal/statuscol.nvim" } },
+    -- { "kevinhwang91/nvim-ufo", dependencies = { "kevinhwang91/promise-async", "luukvbaal/statuscol.nvim" } },
+    { "luukvbaal/statuscol.nvim" },
+    {
+        "chrisgrieser/nvim-origami", event = "VeryLazy", opts = {},
+        init = function()
+            vim.opt.foldlevel = 99
+            vim.opt.foldlevelstart = 99
+        end,
+    },
     { "lukas-reineke/indent-blankline.nvim", main = "ibl" },
     "HiPhish/rainbow-delimiters.nvim",
     "lewis6991/gitsigns.nvim",

@@ -39,17 +39,17 @@
             "command": 
             {
                 "action": "switchToTab",
-                "index": 7
+                "index": 4
             },
-            "id": "User.switchToTab.D7681B66"
+            "id": "User.switchToTab.F747588A"
         },
         {
             "command": 
             {
                 "action": "switchToTab",
-                "index": 4
+                "index": 7
             },
-            "id": "User.switchToTab.F747588A"
+            "id": "User.switchToTab.D7681B66"
         },
         {
             "command": 
@@ -178,7 +178,6 @@
             "id": "User.scrollUp.0"
         }
     ],
-    "confirmCloseAllTabs": false,
     "copyFormatting": "none",
     "copyOnSelect": false,
     "defaultProfile": "{574e775e-4f2a-5b96-ac1e-a2962a402336}",
@@ -188,20 +187,20 @@
     "keybindings": 
     [
         {
-            "id": null,
-            "keys": "ctrl+alt+2"
-        },
-        {
-            "id": null,
-            "keys": "ctrl+alt+9"
+            "id": "User.switchToTab.D3F0B923",
+            "keys": "ctrl+1"
         },
         {
             "id": "User.switchToTab.F747588A",
             "keys": "ctrl+5"
         },
         {
-            "id": "User.switchToTab.D3F0B923",
-            "keys": "ctrl+1"
+            "id": null,
+            "keys": "ctrl+alt+2"
+        },
+        {
+            "id": null,
+            "keys": "ctrl+alt+9"
         },
         {
             "id": null,
@@ -224,12 +223,12 @@
             "keys": "alt+right"
         },
         {
-            "id": null,
-            "keys": "ctrl+alt+1"
-        },
-        {
             "id": "User.switchToTab.75247157",
             "keys": "ctrl+6"
+        },
+        {
+            "id": null,
+            "keys": "ctrl+alt+1"
         },
         {
             "id": null,
@@ -237,19 +236,15 @@
         },
         {
             "id": null,
-            "keys": "ctrl+alt+4"
-        },
-        {
-            "id": null,
             "keys": "ctrl+alt+7"
         },
         {
             "id": null,
-            "keys": "ctrl+alt+5"
+            "keys": "ctrl+alt+4"
         },
         {
             "id": null,
-            "keys": "ctrl+alt+6"
+            "keys": "ctrl+alt+5"
         },
         {
             "id": "User.switchToTab.2A0DA8E0",
@@ -257,11 +252,11 @@
         },
         {
             "id": null,
-            "keys": "ctrl+alt+8"
+            "keys": "ctrl+alt+6"
         },
         {
             "id": null,
-            "keys": "ctrl+c"
+            "keys": "ctrl+alt+8"
         },
         {
             "id": "User.scrollUp.0",
@@ -269,11 +264,15 @@
         },
         {
             "id": null,
-            "keys": "ctrl+v"
+            "keys": "ctrl+c"
         },
         {
             "id": "User.find",
             "keys": "ctrl+shift+f"
+        },
+        {
+            "id": null,
+            "keys": "ctrl+v"
         },
         {
             "id": null,
@@ -340,12 +339,12 @@
             "keys": "ctrl+9"
         },
         {
-            "id": "User.closePane",
-            "keys": "alt+shift+w"
-        },
-        {
             "id": "User.resizePane.F747588A",
             "keys": "alt+shift+j"
+        },
+        {
+            "id": "User.closePane",
+            "keys": "alt+shift+w"
         },
         {
             "id": "User.resizePane.87C324ED",
@@ -483,5 +482,6 @@
         }
     ],
     "useAcrylicInTabRow": false,
+    "warning.confirmCloseAllTabs": false,
     "windowingBehavior": "useNew"
 }
