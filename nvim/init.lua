@@ -66,7 +66,6 @@ for _, f in ipairs(vim.fn.globpath(vim.fn.stdpath("config").."/lua", "*-config.l
         require(f)
         s = s .. "," .. f
     end
-
 end
 -- vim.api.nvim_echo({{s, "WarningMsg"}}, true, {})
 

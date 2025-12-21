@@ -1,10 +1,19 @@
-require"nvim-treesitter.configs".setup{
-    ensure_installed = { "c", "lua", "vim", "vimdoc", "python", "go", "lua", "luadoc", "markdown", "markdown_inline" },
-    sync_install = false,
-    auto_install = true,
+-- require"nvim-treesitter.configs".setup{}
+-- require"nvim-treesitter.configs".setup{
+--     ensure_installed = { "c", "lua", "vim", "vimdoc", "python", "go", "lua", "luadoc", "markdown", "markdown_inline" },
+--     sync_install = false,
+--     auto_install = true,
+--
+--     highlight = {
+--         enable = true,
+--         additional_vim_regex_highlighting = false,
+--     },
+-- }
 
-    highlight = {
-        enable = true,
-        additional_vim_regex_highlighting = false,
-    },
-}
+local treesitter = require"nvim-treesitter"
+
+treesitter.setup{}
+
+treesitter.install{ "c", "lua", "vim", "vimdoc", "python", "go", "lua", "luadoc", "markdown", "markdown_inline" }
+
+
