@@ -1,4 +1,4 @@
-local lspconfig = require("lspconfig")
+local lspconfig = vim.lsp.config
 local lsp = require("lsp-zero")
 
 lsp.on_attach(function(client, bufnr)
@@ -34,7 +34,7 @@ require("mason").setup({})
 --     }
 -- })
 
-lspconfig.basedpyright.setup({
+lspconfig.basedpyright = {
     settings = {
         basedpyright = {
             analysis = {
@@ -42,38 +42,36 @@ lspconfig.basedpyright.setup({
             }
         }
     }
-})
+}
 
-lspconfig.ols.setup({
+lspconfig.ols = {
     settings = {
         enable_hover = true,
         enable_snippets = true,
         enable_references = true,
     }
-})
+}
 
-lspconfig.biome.setup({
+lspconfig.biome = {
     on_attach = function(client)
         client.server_capabilities.documentFormattingProvider = false
     end,
-})
+}
 
 
-lspconfig.zls.setup({
+lspconfig.zls = {
     settings = {
         zls = {
             enable_build_on_save = false,
         },
         enable_build_on_save = false,
     }
-})
+}
 vim.g.zig_fmt_autosave=0
 
-lspconfig.gdscript.setup{
+lspconfig.gdscript = {}
 
-}
-
-lspconfig.gopls.setup({
+lspconfig.gopls = {
     on_attach = function(client, bufnr)
         vim.api.nvim_create_autocmd("BufWritePre", {
             buffer = bufnr,
@@ -82,15 +80,15 @@ lspconfig.gopls.setup({
             end,
         })
     end,
-})
+}
 
 -- vim.lsp.log.set_level 'debug'
 -- lua =require("mason-lspconfig").get_available_servers()
-lspconfig.cssls.setup({})
-lspconfig.html.setup({})
-lspconfig.lua_ls.setup({})
-lspconfig.omnisharp.setup({})
-lspconfig.texlab.setup({})
-lspconfig.denols.setup({})
-lspconfig.asm_lsp.setup({})
-lspconfig.clangd.setup({})   -- seems to work for now?
+lspconfig.cssls = {}
+lspconfig.html = {}
+lspconfig.lua_ls = {}
+lspconfig.denols = {}
+lspconfig.omnisharp = {}
+lspconfig.texlab = {}
+lspconfig.asm_lsp = {}
+lspconfig.clangd = {}   -- seems to work for now?
